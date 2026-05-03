@@ -1,0 +1,46 @@
+{
+  "ticker": "AAPL",
+  "start_date": "2000-01-01",
+  "end_date": "2026-04-01",
+  "train_timesteps": 1000000,
+  "window_size": 30,
+  "reward_mode_default": "immediate",
+  "initial_cash": 10000,
+  "trade_fee": 0.0,
+  "normalize_methods": [
+    "minmax",
+    "zscore",
+    "sigmoid",
+    "l2"
+  ],
+  "indicators": [
+    "SMA",
+    "OBV",
+    "MOM",
+    "STOCH",
+    "MACD",
+    "CCI",
+    "ADX",
+    "TRIX",
+    "ROC",
+    "SAR",
+    "TEMA",
+    "TRIMA",
+    "WMA",
+    "DEMA",
+    "MFI",
+    "CMO",
+    "STOCHRSI",
+    "UO",
+    "BOP",
+    "ATR"
+  ],
+  "dqn_base_params": {
+    "learning_rate": 0.0001,
+    "buffer_size": 100000,
+    "batch_size": 128,
+    "gamma": 0.99,
+    "target_update_interval": 1000
+  },
+  "dqn_alt_learning_rate": 0.01
+}
